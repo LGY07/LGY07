@@ -43,14 +43,3 @@ _generated with [Platane/snk](https://github.com/Platane/snk)_
 
 #### 我的职业:
 `大学生` `运维开发`
-
-#### 我的计划:
-
-- [x] Bash
-- [x] Rust
-- [x] C
-- [ ] C++
-- [ ] GLSL
-- [ ] TypeScript
-- [ ] Kotlin
-- [ ] Java
