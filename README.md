@@ -43,14 +43,3 @@ _generated with [Platane/snk](https://github.com/Platane/snk)_
 
 #### My occupation:
 `College student` `DevOps`
-
-#### My plan:
-
-- [x] Bash
-- [x] Rust
-- [x] C
-- [ ] C++
-- [ ] GLSL
-- [ ] TypeScript
-- [ ] Kotlin
-- [ ] Java
